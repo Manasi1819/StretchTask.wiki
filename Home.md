@@ -18,7 +18,7 @@ You can withdraw the money from an ATM by performing the following tasks.
 Insert your ATM card in the ATM machine in the slot marked as **CARD** in _Figure 1: ATM Machine_.
 
 **Step 2: Select Language**
-Select the desired language from the language options that is displayed in the ATM Screen in _Figure 1: ATM Machine_.
+Select the desired language from the language options that is displayed in the **ATM Screen** in _Figure 1: ATM Machine_.
 
 **Step 3: Select the Bank Account Type**
 The **ATM Screen** displays your existing bank account types, from where you want to withdraw the money, as follows: _Savings Account_ or _Current Account_. 
@@ -47,7 +47,7 @@ Now, enter your withdrawal amount and press **Enter**.
 Now, collect the cash from the lower slot marked as **CASH** in _Figure 1: ATM Machine_.
 
 **Step 9: Take a printed receipt**
-After you collect the cash, the **ATM** Screen prompts you with an option to print a receipt of the transaction. If you want a printed receipt, select _Yes_ by pressing the appropriate **Select** button. 
+After you collect the cash, the **ATM Screen** prompts you with an option to print a receipt of the transaction. If you want a printed receipt, select _Yes_ by pressing the appropriate **Select** button. 
 
 Collect the printed receipt from the slot marked as **RECEIPT** in _Figure 1: ATM Machine_.
 
